@@ -1,0 +1,212 @@
+* {
+    margin: 0; 
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+h2 {
+    font-size: 34px;    
+    font-weight: normal;
+}
+
+a.btn {
+    color: white;
+    background-color: #0067b8;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-right: 20px;
+    text-decoration: none;
+}
+
+a.btn:hover {
+    background-color: #013f6e;
+}
+
+header {
+    /* background-color: orange;  */
+    display: flex; 
+    justify-content: space-between; 
+    padding: 5px 8%; 
+}
+
+header nav {
+    display: flex; 
+    align-items: center;
+}
+
+header nav img {
+    height: 50%;
+    margin-right: 20px;
+}
+
+header nav ul {
+    list-style: none; 
+    display: flex; 
+    gap: 20px;
+}
+
+header nav ul li a {
+    text-decoration: none; 
+    color: black;
+    padding: 0 0 2px; 
+}
+
+header nav ul li a:hover {
+    border-bottom: 2px;
+    border-bottom-color: black;
+    border-bottom-style: solid;
+}
+
+div#slider {
+    height: 550px;
+}
+
+div#slider .slide {
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+}
+
+div#slider .slide article {
+    position: relative;
+    top: 30%;
+    left: 10%;
+    width: 30%;
+}
+
+div#slider .slide article p {    
+    line-height: 1.5em;
+    /* color: white; */
+    margin: 20px 0;
+}
+
+div#slider .slide article a {
+    font-weight: bold;
+    display: inline-block;
+    text-decoration: none;
+}
+
+div#slider .slide article a.link {
+    color: #0067b8;
+}
+
+div#slider .slide article a.link:hover {
+    text-decoration: underline;
+}
+
+div#slider .slide:first-child {
+    background-image: url('../img/slide-1.avif');
+}
+
+div#products {
+    padding: 100px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+}
+
+div#products section {
+    box-shadow: 3px 3px 3px lightgray;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 24%;
+}
+
+div#products section img {
+    width: 100%;
+}
+
+div#products section h2 {
+    margin: 20px;
+}
+
+div#products section p {
+    margin: 20px;
+    line-height: 1.5em;
+}
+
+div#products section a {
+    display: block;
+    position: relative;
+    bottom: 20px;
+    left: 20px;
+}
+
+div#banner {
+    height: 600px;
+    padding: 10px 8%;
+}
+
+div#banner section {
+    height: 100%;
+    background-image: url('../img/banner.avif');
+}
+
+div#banner section article {
+    position: relative;
+    top: 30%;
+    left: 10%;
+    width: 30%;
+}
+
+div#banner section article h2 {
+    line-height: 1.5em;
+}
+
+div#banner section article p {
+    line-height: 1.5em;
+    margin: 30px 0;
+}
+
+footer {
+    background-color: rgb(236, 236, 236);
+    padding: 40px 8% 20px;
+}
+
+footer #upper-footer {
+    display: flex;
+    justify-content: space-between;
+}
+
+footer #upper-footer nav h3 {
+    color: rgb(122, 122, 122);
+    margin-bottom: 10px;
+}
+
+footer nav ul {
+    list-style: none;
+    line-height: 2.5em;
+}
+
+footer nav ul li a {
+    text-decoration: none;
+    color: rgb(122, 122, 122);
+    font-size: 0.8em;
+}
+
+footer nav ul li a:hover {
+    text-decoration: underline;
+    color: black;
+}
+
+footer #lower-footer {
+    display: flex;
+    justify-content: space-between;
+}
+
+footer #lower-footer nav ul {
+    display: flex;
+    gap: 20px;
+}
+
+footer #lower-footer nav ul li:last-child {
+    color: rgb(122, 122, 122);
+    font-size: 0.8em;
+}
